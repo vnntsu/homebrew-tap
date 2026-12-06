@@ -1,6 +1,6 @@
 cask "vikey" do
-  version "0.1.2"
-  sha256 "9351c71227fbd22a8fd05d4cc795135f2729bb6beff65045cc26bc4a4b5dae6a"
+  version "0.1.3"
+  sha256 "61a772d8281835c62ffaba8eebb9415f9b7400c3fefff48aa87118c3885d4f36"
 
   url "https://github.com/vnntsu/vikey/releases/download/v#{version}/ViKey-#{version}.zip"
   name "ViKey"
